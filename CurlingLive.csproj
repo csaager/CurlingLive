@@ -1,0 +1,112 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net9.0-android35.0</TargetFrameworks>
+    <OutputType>Exe</OutputType>
+    <UseMaui>true</UseMaui>
+    <SingleProject>true</SingleProject>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">16.0</SupportedOSPlatformVersion>
+    <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">29.0</SupportedOSPlatformVersion>
+    <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.17763.0</SupportedOSPlatformVersion>
+    <TargetPlatformMinVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.17763.0</TargetPlatformMinVersion>
+    <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'tizen'">4.0</SupportedOSPlatformVersion>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <SignAssembly>False</SignAssembly>
+    <AssemblyOriginatorKeyFile>P:\CURLIT\Technic\curlit_curling_information_technology_ag_Dev_2023_2026.p7b</AssemblyOriginatorKeyFile>
+    <Title>Curling Live</Title>
+    <PackageIcon>CurlingLive.png</PackageIcon>
+    <PackageTags>curling;live results;results;world curling</PackageTags>
+    <AssemblyVersion>2.0</AssemblyVersion>
+    <FileVersion>2.0.0.0</FileVersion>
+    <NuGetAudit>False</NuGetAudit>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net9.0-ios|AnyCPU'">
+    <WarningLevel>3</WarningLevel>
+    <ApplicationTitle>Curling Live</ApplicationTitle>
+    <ApplicationId>com.curlit.curlinglive</ApplicationId>
+    <ApplicationDisplayVersion>2.0.0</ApplicationDisplayVersion>
+    <ApplicationVersion>2</ApplicationVersion>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net9.0-android35.0|AnyCPU'">
+    <WarningLevel>3</WarningLevel>
+    <ApplicationTitle>Curling Live</ApplicationTitle>
+    <ApplicationId>com.curlit.curlinglive</ApplicationId>
+    <ApplicationVersion>2</ApplicationVersion>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net9.0-tizen6.0|AnyCPU'">
+    <WarningLevel>3</WarningLevel>
+    <ApplicationTitle>Curling Live</ApplicationTitle>
+    <ApplicationId>com.curlit.curlinglive</ApplicationId>
+    <ApplicationDisplayVersion>2.0.0</ApplicationDisplayVersion>
+    <ApplicationVersion>2</ApplicationVersion>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net9.0-windows10.0.26100.0|AnyCPU'">
+    <WarningLevel>3</WarningLevel>
+    <ApplicationTitle>Curling Live</ApplicationTitle>
+    <ApplicationId>com.curlit.curlinglive</ApplicationId>
+    <ApplicationDisplayVersion>2.0.0</ApplicationDisplayVersion>
+    <ApplicationVersion>2</ApplicationVersion>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net9.0-ios|AnyCPU'">
+    <WarningLevel>3</WarningLevel>
+    <ApplicationTitle>Curling Live</ApplicationTitle>
+    <ApplicationId>com.curlit.curlinglive</ApplicationId>
+    <ApplicationDisplayVersion>2.0.0</ApplicationDisplayVersion>
+    <ApplicationVersion>2</ApplicationVersion>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net9.0-android35.0|AnyCPU'">
+    <WarningLevel>3</WarningLevel>
+    <ApplicationTitle>Curling Live</ApplicationTitle>
+    <ApplicationId>com.curlit.curlinglive</ApplicationId>
+    <ApplicationVersion>2</ApplicationVersion>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net9.0-tizen6.0|AnyCPU'">
+    <WarningLevel>3</WarningLevel>
+    <ApplicationTitle>Curling Live</ApplicationTitle>
+    <ApplicationId>com.curlit.curlinglive</ApplicationId>
+    <ApplicationDisplayVersion>2.0.0</ApplicationDisplayVersion>
+    <ApplicationVersion>2</ApplicationVersion>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net9.0-windows10.0.26100.0|AnyCPU'">
+    <WarningLevel>3</WarningLevel>
+    <ApplicationTitle>Curling Live</ApplicationTitle>
+    <ApplicationId>com.curlit.curlinglive</ApplicationId>
+    <ApplicationDisplayVersion>2.0.0</ApplicationDisplayVersion>
+    <ApplicationVersion>2</ApplicationVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\curlit\images\CurlingLive.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Maui.Controls" Version="9.0.51" />
+    <PackageReference Include="Microsoft.Maui.Essentials" Version="9.0.51" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Platforms\Android\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <MauiXaml Update="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </MauiXaml>
+  </ItemGroup>
+
+</Project>
